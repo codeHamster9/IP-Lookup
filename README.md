@@ -1,4 +1,4 @@
-# Torq IP Lookup
+# IP Lookup
 
 A high-performance Vue 3 + TypeScript application for looking up IP addresses, displaying their country flags, and tracking their local time in real-time.
 
